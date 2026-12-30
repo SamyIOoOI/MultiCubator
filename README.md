@@ -82,6 +82,10 @@ Full write-up in [Problem To Be Solved](Portfolio/Problem/Problem%20To%20Be%20So
 
 <p align="center"><b>The finished MultiCubator, as shown in a school post.</b></p>
 
+<p align="center"><img src="Photos/Real-Device-2.jpg" width="700"></p>
+
+<p align="center"><b>The finished MultiCubator.</b></p>
+
 <p align="center"><img src="Photos/CircuitDiagram.PNG" width="650"></p>
 
 <p align="center"><b>The MultiCubator circuit schematic.</b></p>
